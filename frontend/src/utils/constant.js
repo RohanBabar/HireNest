@@ -1,0 +1,9 @@
+export const USER_API_END_POINT="http://localhost:3000/api/v1/user";
+export const JOB_API_END_POINT="http://localhost:3000/api/v1/job";
+export const APPLICATION_API_END_POINT="http://localhost:3000/api/v1/application";
+export const COMPANY_API_END_POINT="http://localhost:3000/api/v1/company";
+export const MESSAGE_API_END_POINT="http://localhost:3000/api/v1/message";
+export const INTERVIEW_API_END_POINT="http://localhost:3000/api/v1/interview";
+export const OFFER_API_END_POINT="http://localhost:3000/api/v1/offer";
+export const ANALYTICS_API_END_POINT="http://localhost:3000/api/v1/analytics";
+export const NOTIFICATION_API_END_POINT="http://localhost:3000/api/v1/notification";
